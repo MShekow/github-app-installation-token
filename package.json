@@ -9,7 +9,7 @@
   "license": "MIT",
   "dependencies": {
     "octokit": "5.0.7",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "type": "module"
 }
